@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>package_anvesh</name>
+  <version>0.0.1</version>
+  <description>Pick and place package, visualized in RViZ</description>
+
+  <maintainer email="anvesh@umd.edu">you</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>moveit_ros_planning_interface</depend>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>moveit_configs_utils</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
